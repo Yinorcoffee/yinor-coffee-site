@@ -364,6 +364,7 @@ write(path.join(out, '_redirects'),
 // GitHub Pages has no server-side redirects, so each legacy path gets a lightweight
 // redirect page: canonical points at the real URL and the browser is forwarded there.
 const legacyRedirects = [
+  ['home', '/'],
   ['about-us', '/about-us-coffee-beans/'],
   ['about', '/about-us-coffee-beans/'],
   ['contact', '/request-a-consultation-coffee-wholesale-inquiry/'],
